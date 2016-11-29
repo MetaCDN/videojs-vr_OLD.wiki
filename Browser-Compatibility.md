@@ -1,5 +1,3 @@
-Welcome to the videojs-vr wiki!
-
 # Supported PC Browsers for WebVR:
 - [x] Chromium (Tested WebVR 1.1 Build Oct 29) [1]
 	- [x] Oculus Rift
