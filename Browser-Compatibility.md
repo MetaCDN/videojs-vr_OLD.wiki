@@ -1,10 +1,10 @@
 # Supported PC Browsers for WebVR:
 - [x] Chromium (Tested WebVR 1.1 Build Oct 29) [1]
 	- [x] Oculus Rift
-	- [ ] HTC Vive *(Untested)*
+	- [x] HTC Vive
 - [x] Firefox Nightly (53.0a1) [2]
 	- [x] Oculus Rift
-	- [ ] HTC Vive *(Untested)*
+	- [x] HTC Vive
 
 [1]: Needs webm format (vp8/vp9) video to test
 
@@ -22,7 +22,7 @@
 # Mobile:
 - [x] Android Chrome (polyfill) [4]
 	- [x] Galaxy S6 (Tested Chrome 54.0.2840.85)
-        - [ ] Galaxy S7 *(Untested)*
+        - [x] Galaxy S7 (Tested Chrome 54.0.2840.68)
         - [x] Nexus 5/6 (Tested Chrome 54.0.2840.85)
         - [ ] Pixel *(Untested)*
 	- [ ] "Android Internet Browser" - No asserted support
