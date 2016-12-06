@@ -12,12 +12,12 @@
 
 # Mac/PC Browsers for polyfill pan and scan:
 - [x] Chrome (Tested 54.0.2840.99 m 64-bit)
-- [x] Safari (Tested Version 9.0 10601.1.56.2) [3]
+- [x] Safari (Tested Version 10.0.1 (12602.2.14.0.7) [3]
 - [x] Firefox (Tested 50.0.1 PC)
 - [x] IE Edge
 - [ ] IE 11 Windows 10 *(Not working)*
 
-[3] [Needs same domain workaround](https://bugs.webkit.org/show_bug.cgi?id=135379)
+[3] [Needs same domain / local workaround on macOS 10.10.X and 10.11.X](https://bugs.webkit.org/show_bug.cgi?id=135379)
 
 # Mobile:
 - [x] Android Chrome (polyfill) [4]
