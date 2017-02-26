@@ -24,15 +24,15 @@
 	- [x] Galaxy S6 (Tested Chrome 54.0.2840.85)
         - [x] Galaxy S7 (Tested Chrome 54.0.2840.68)
         - [x] Nexus 5/6 (Tested Chrome 54.0.2840.85)
-        - [ ] Pixel *(Untested)*
+        - [x] Pixel (Tested Chrome M56 - better performance on M57/M58)
 	- [ ] "Android Internet Browser" - No asserted support
 
-[4]: Mobile Chrome -> est. Jan 2017 "Native" WebVR support (more performant)
+[4]: Mobile Chrome -> M56 "Native" WebVR support available under "Origin Trial" for Daydream Devices.
 
 - [x] iOS 10 Safari (polyfill)
 	- [x] iPhone 7
 	- [x] iPhone 6s
-	- [x] iPhone 5s - Performance is very average, with strobing video on pan.
+	- [x] iPhone 5s/6 - Performance is very average, with strobing video on pan.
 - GearVR
 	- [x] Samsung Internet Browser for GearVR (WebVR support) [5]
 
