@@ -1,8 +1,8 @@
 # Supported PC Browsers for WebVR:
-- [x] Chromium (Tested WebVR 1.1 Build Oct 29) [1]
+- [x] Chromium (Tested WebVR 1.1 Build June 6 2017) [1]
 	- [x] Oculus Rift
 	- [x] HTC Vive
-- [x] Firefox Nightly (53.0a1) [2]
+- [x] Firefox (55.0.1 64-Bit) [2]
 	- [x] Oculus Rift
 	- [x] HTC Vive
 
@@ -11,17 +11,15 @@
 [2]: Supports all VoD and Live HTML5 video formats
 
 # Mac/PC Browsers for polyfill pan and scan:
-- [x] Chrome (Tested 54.0.2840.99 m 64-bit)
-- [x] Safari (Tested Version 10.0.1 (12602.2.14.0.7) [3]
-- [x] Firefox (Tested 50.0.1 PC)
+- [x] Chrome (Tested 60.0.3112.90 m 64-bit)
+- [x] Safari (Tested Version  10.1.2 (12603.3.8)
+- [x] Firefox (Tested 54.0.1 64-Bit Mac)
 - [x] IE Edge
 - [ ] IE 11 Windows 10 *(Not working)*
 
-[3] [Needs same domain / local workaround on macOS 10.10.X and 10.11.X](https://bugs.webkit.org/show_bug.cgi?id=135379)
-
 # Mobile:
 - [x] Android Chrome (polyfill) [4]
-	- [x] Galaxy S6 (Tested Chrome 54.0.2840.85)
+	- [x] Galaxy S6 (Tested Chrome 59.0.3071.125)
         - [x] Galaxy S7 (Tested Chrome 54.0.2840.68)
         - [x] Nexus 5/6 (Tested Chrome 54.0.2840.85)
         - [x] Pixel (Tested Chrome M56 - better performance on M57/M58)
@@ -34,6 +32,7 @@
 	- [x] iPhone 6s
 	- [x] iPhone 5s/6 - Performance is very average, with strobing video on pan.
 - GearVR
+	- [x] Oculus Browser for GearVR
 	- [x] Samsung Internet Browser for GearVR (WebVR support) [5]
 
 [5]: Page can be opened Samsung Internet for Android, then you can place your phone inside the GearVR. Tracking performance has improved in most recent version, but is still not great.
